@@ -1,13 +1,11 @@
 # CustomerSupportAssociate - AI-Powered Support Automation
 
-<div align="center">
-
 **Enterprise-grade autonomous customer support with strict guardrails and comprehensive safety mechanisms. Especially designed for retail businesseses that utilize Zendesk or SalesForce as their CRM. **
 
 ## 📋 Key Features
 
 ### Zendesk and Salesforce Integration
--  **Zendesk webhooks** with HMAC-SHA256 validation
+-  Zendesk webhooks** with HMAC-SHA256 validation
 -  **Salesforce webhooks** with certificate validation
 
 ### Multi-Tenant Support
@@ -36,8 +34,6 @@
 - **Sentiment-aware** responses with extra empathy
 - **Hybrid search** ensures relevant policy retrieval
 - **All errors trigger escalation** (no silent failures)
-
-</div>
 
 ---
 
@@ -98,8 +94,6 @@ Salesforce Certificate   24h TTL     Per-Client   Nodes      PayPal    Salesforc
 IMAP                                              Sentiment   Shopify
                                                   Hybrid RAG  AfterShip
 ```
-
-**See [SYSTEM_DOCUMENTATION.md](./SYSTEM_DOCUMENTATION.md) for complete architecture details.**
 
 ## 🔧 Configuration
 
